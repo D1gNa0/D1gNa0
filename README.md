@@ -1,16 +1,25 @@
-## Hi there 👋
+# 👋 Hi, this is literally for google search to index my github profile.
 
-<!--
-**D1gNa0/D1gNa0** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a medical student who's always enjoyed building things with code.
 
-Here are some ideas to get you started:
+Programming started as a hobby, and these days I spend a lot of time experimenting with AI-assisted development (or *vibe coding* 😄). I enjoy turning random ideas into actual projects and learning new technologies along the way.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Projects
+
+I'm the creator of **Kerlyss**, one of the projects I've had the most fun building.
+
+You'll also find experiments, side projects, and whatever catches my interest next.
+
+### 🛠️ Tech I enjoy
+
+* C++
+* C#
+* Python
+* Web development
+* AI-assisted development
+
+### 📫 Find me
+
+* Instagram: **@melihkerema**
+
+Thanks for stopping by!
